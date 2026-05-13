@@ -31,7 +31,7 @@ This will prove that your Agent can:
 ## 🌷 How to Participate
 
 1. **Fork** this repo on GitHub
-2. **Fill in the missing peices** in [`github-agent.py`](src/github-agent.py) to build your MCP-connected Agent
+2. **Fill in the missing pieces** in [`github-agent.py`](src/github-agent.py) to build your MCP-connected Agent
 3. **Push your code** to your forked repo
 4. **[Submit the link](https://forms.gle/VbyhQrKz1niyzBmGA) to the repo** so we can see your creation in full bloom!
 
